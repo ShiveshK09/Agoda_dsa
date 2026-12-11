@@ -1,4 +1,5 @@
 //https://leetcode.com/problems/happy-number/
+//Pattern: Fast and Slow Pointers (Floyd’s Cycle Detection Algorithm)
 class Solution {
     public boolean isHappy(int n) {
         int slow=n,fast=n;
