@@ -1,4 +1,5 @@
 //https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+//Pattern: Greedy Algorithm (Single Pass) + Tracking Minimum So Far
 class Solution {
     public int maxProfit(int[] prices) {
         int left=0,profit=0;
